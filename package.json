@@ -1,0 +1,8 @@
+{
+  "name": "fund-lens-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "移动端基金净值估算看板（个人参考）",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=18"}
+}

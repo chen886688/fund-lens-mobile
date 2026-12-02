@@ -1,0 +1,15 @@
+{
+  "name": "净值簿 - 基金净值估算",
+  "short_name": "净值簿",
+  "description": "移动端基金净值估算与自选持仓看板",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d3932",
+  "theme_color": "#0d3932",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
